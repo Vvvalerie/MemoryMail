@@ -1,0 +1,17 @@
+Intermediate/
+Saved/
+.idea/
+.vs/
+.vsconfig
+*.sln
+
+Build/
+_Package/
+_AdditionContent/
+Binaries/
+!Plugins/SessionsWithLobby/Binaries/
+BuildMy.bat
+Build_hrust.bat
+Build_Test.bat
+HellowTest.cum
+BildNadya.bat
